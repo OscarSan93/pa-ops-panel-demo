@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetirementServices — Operations Panel</title>
+<meta name="description" content="Interactive demo of a human-in-the-loop operations panel for 401(k) participant requests. All data is fictional.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-banner">Portfolio demo by Oscar Santiago — an internal operations tool for a fictional 401(k) provider, <b>RetirementServices</b>. All people and data are invented. <a href="https://github.com/OscarSan93/pa-ops-panel-demo" target="_blank" rel="noopener">About this project</a></div>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="brand-t">RetirementServices</div><div class="brand-s">Participant Advisory</div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">Runs locally on the operator's Mac. Nothing is sent or approved without a human.</div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div><div class="tag-top">Operations Panel <span class="muted small">· buttons run the routines directly; judgment calls go to a human or the PA Assistant</span></div><h1 id="sec-title">Start of day</h1><p id="sec-sub" class="muted"></p></div>
+      <div class="top-r"><span class="pill ok" id="login-pill">All logins OK</span></div>
+    </header>
+    <section id="content"></section>
+  </main>
+</div>
+
+<div id="runbar" class="runbar hidden">
+  <div class="rb-head">
+    <div><b id="rb-title"></b> <span id="rb-state" class="pill"></span></div>
+    <div class="rb-btns">
+      <button id="rb-pause" class="btn sm">⏸ Pause</button>
+      <button id="rb-stop" class="btn sm danger">■ Stop</button>
+      <button id="rb-close" class="btn sm ghost">✕</button>
+    </div>
+  </div>
+  <div class="prog"><div id="rb-prog"></div></div>
+  <pre id="rb-log"></pre>
+</div>
+
+<button id="ai-btn" class="ai-btn">💬 PA Assistant</button>
+<div id="ai" class="ai hidden">
+  <div class="ai-head"><b>PA Assistant</b><span class="muted small">demo · rule-based replies</span><button id="ai-x" class="btn sm ghost">✕</button></div>
+  <div id="ai-log" class="ai-log"></div>
+  <form id="ai-form" class="ai-form"><input id="ai-in" placeholder="Ask: why is a request rejected? what is RMD? max loan?" autocomplete="off"><button class="btn">Send</button></form>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-box"><button id="modal-x" class="btn sm ghost modal-x">✕</button><div id="modal-body"></div></div></div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
