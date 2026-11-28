@@ -56,5 +56,5 @@ tr.click{cursor:pointer}tr.click:hover td{background:#f6faff}
 @media (max-width:640px){.app{flex-direction:column}.side{width:auto;padding:12px}.brand{padding-bottom:8px}nav{display:flex;overflow-x:auto;gap:4px}nav a{white-space:nowrap;padding:8px 10px;font-size:14px}.side-foot{display:none}.main{padding:16px}.runbar{left:0}.grid{grid-template-columns:1fr}}
 .tag-top{color:#0b1f3a;font-weight:700;font-size:15px;margin-bottom:6px}
 
-@media (max-width:1000px) and (min-width:641px){.side{width:210px}nav a{font-size:16px;padding:11px 14px}.runbar{left:210px}.main{padding:18px}}
+@media (max-width:1000px) and (min-width:641px){.side{width:210px}.brand-t{font-size:17px}nav a{font-size:16px;padding:11px 14px}.runbar{left:210px}.main{padding:18px}}
 .top-r{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
