@@ -67,9 +67,9 @@ const SECTIONS = {
   start: { t: "Start of day", s: "Runs on its own when the laptop wakes up; buttons are here if you need them again.", r: renderStart },
   participant: { t: "Participant", s: "Look up a participant and send instructions from the macros as a ticket draft. (Module designed by a teammate, integrated into this panel.)", r: renderParticipant },
   calls: { t: "📞 Calls today", s: "Phone-call summaries matched to the right participant.", r: renderCalls },
-  rk: { t: "Recordkeeper approvals", s: "Daily pending report: loans, in-service, hardship and separation requests.", r: renderRK },
-  es: { t: "E-signature queue", s: "Signed forms waiting for review, oldest first, with the 24 h SLA.", r: renderES },
-  all: { t: "All buttons", s: "Every action in one place.", r: renderAll },
+  rk: { t: "Recordkeeper", s: "Daily pending report: loans, in-service, hardship and separation requests.", r: renderRK },
+  es: { t: "E-Signature", s: "Signed forms waiting for review, oldest first, with the 24 h SLA.", r: renderES },
+  all: { t: "All", s: "Every action in one place.", r: renderAll },
   maint: { t: "Maintenance", s: "Logins, playbook sync and run history.", r: renderMaint },
 };
 function go(sec) {
@@ -260,3 +260,5 @@ let tt; function toast(t) { const el = $("#toast"); el.textContent = t; el.class
 const fromHash = () => { const h = location.hash.slice(1); go(h in SECTIONS ? h : "start"); };
 window.addEventListener("hashchange", () => { if (location.hash.slice(1) !== state.sec) fromHash(); });
 fromHash();
+$("#upd").onclick = () => toast("Panel is up to date (demo).");
+$("#gacc").onclick = () => toast("Google access OK (demo).");
