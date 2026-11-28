@@ -262,3 +262,4 @@ window.addEventListener("hashchange", () => { if (location.hash.slice(1) !== sta
 fromHash();
 $("#upd").onclick = () => toast("Panel is up to date (demo).");
 $("#gacc").onclick = () => toast("Google access OK (demo).");
+if (/[?&]preview/.test(location.search)) { D.today.forEach(r => { state.results[r.request_id] = { r, rv: review(r) }; }); go("rk"); const g = document.querySelector("#content .grid"); if (g) g.style.display = "none"; document.querySelector(".demo-banner").style.display = "none"; }
